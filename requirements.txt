@@ -1,5 +1,4 @@
 streamlit
 ezdxf
 pandas
-openpyxl
 xlsxwriter
